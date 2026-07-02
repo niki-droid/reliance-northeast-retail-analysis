@@ -56,7 +56,7 @@ patterns using SQL, Power BI, and Excel.
 ---
 
 ## Dashboard
-Dashboard_reliance_sales.png
+![Dashboard](dashboard_reliance_sales.png)
 
 ---
 
