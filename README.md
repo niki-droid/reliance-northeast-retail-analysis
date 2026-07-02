@@ -54,9 +54,10 @@ be interpreted as full annual or seasonal trends.
 ---
 
 ## Files in This Repository
-- `NE sale report till 22th jan 2021,22,23 - Sale Report/` — raw dataset (CSV)
-- `reliance_sales_ne.sql/` — SQL queries with comments
-- `reliance_ne_bi/` — Power BI file (.pbix) and dashboard screenshot
-- `documentation_ne/` — full case study documentation
+- `NE sale report till 22th jan 2021,22,23 - Sale Report.csv` — raw dataset
+- `reliance_sales_ne.sql` — SQL queries with comments
+- `reliance_ne_bi.pbix` — Power BI dashboard file
+- `dashboard_reliance_sales.png` — Dashboard screenshot
+- `documentation_ne.docx` — Full case study documentation
 
 
