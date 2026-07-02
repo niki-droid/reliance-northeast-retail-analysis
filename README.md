@@ -4,20 +4,6 @@
 PROJECT TITLE:  JANUARY RETAIL PERFORMANCE BENCHMARKING -NORTHEAST REGION (2021-2023)
 
 
-**Description:**
-
-This project analyses real transactional sales data from Reliance Footprint's Northeast region, covering January months across 2021, 2022, and 2023. The analysis identifies year-over-year sales trends, store-level performance (top and bottom performers), dominant product segments, and brand-level growth patterns using SQL, Power BI, and Excel.
-
-**Business Question:**
-
-**Q1.How did overall January sales trend across 3 years?**
-
-**Q2.Which stores are driving and dragging performance?**
-
-**Q3. Which product segment dominate January revenue?**
-
-**Q4. Which brand perform consistently across all 3 january?**
-
 # January Retail Performance Benchmarking — Northeast Region (2021–2023)
 
 This project analyses real transactional sales data from Reliance Footprint's 
